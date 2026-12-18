@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/combine-source-map/)** | **[npm](https://www.npmjs.com/package/@stackline/combine-source-map)** | **[Issues](https://github.com/alexandroit/stackline-combine-source-map/issues)** | **[Repository](https://github.com/alexandroit/stackline-combine-source-map)**
 
-**Current package version:** `1.0.5`
+**Current package version:** `1.0.6`
 
 ---
+
+## What's new in 1.0.6
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `brace-expansion` 5.1.6 (CVE-2026-102277), `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-118764, CVE-2026-140006).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 9).
 
 ## Why this package?
 
@@ -79,7 +87,7 @@ maintainers. It preserves the upstream MIT license and attribution. See
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/combine-source-map@1.0.5` |
+| Package | `@stackline/combine-source-map@1.0.6` |
 | Node.js runtime | `>=12` |
 | CommonJS / primary entry | `./index.js` |
 | Type declarations | `./index.d.ts` |
@@ -90,7 +98,7 @@ maintainers. It preserves the upstream MIT license and attribution. See
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/combine-source-map@1.0.5` |
+| Package | `@stackline/combine-source-map@1.0.6` |
 | API baseline | `combine-source-map@0.8.0` |
 | Runtime | Node.js 12+, browser bundles |
 | Modules | CommonJS and native ESM |
